@@ -2,6 +2,7 @@ import React, { Component } from "react";
 import Filter from "../components/Filter";
 import Products from "../components/Products";
 import Cart from "../components/Cart";
+import Pricing from "../components/Pricing";
 
 export default class HomeScreen extends Component {
   render() {
@@ -16,6 +17,7 @@ export default class HomeScreen extends Component {
             <Cart />
           </div>
         </div>
+        <Pricing />
       </div>
     );
   }

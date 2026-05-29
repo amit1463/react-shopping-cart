@@ -238,6 +238,34 @@ input {
 .success-message {
   color: green;
 }
+/* Pricing */
+.pricing {
+  padding: 1rem;
+  margin: 1rem;
+  border-top: 0.1rem #c0c0c0 solid;
+}
+.pricing h2 {
+  margin-top: 0;
+}
+.pricing-actions {
+  display: flex;
+  justify-content: flex-start;
+  margin-top: 1rem;
+}
+.docs-and-specs {
+  color: #ff8000;
+  text-decoration: underline;
+}
+.cedar-dynos {
+  padding: 2rem;
+}
+.cedar-dynos ul {
+  padding-left: 2rem;
+}
+.cedar-dynos li {
+  margin-bottom: 0.5rem;
+}
+
 /* Orders */
 .orders {
   width: 100%;
